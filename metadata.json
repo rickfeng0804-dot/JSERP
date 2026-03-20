@@ -1,0 +1,5 @@
+{
+  "name": "久欣電機 ERP 系統",
+  "description": "標準企業資源規劃系統，包含儀表板、庫存、客戶與訂單管理，並支援 Firebase 驗證與資料庫。",
+  "requestFramePermissions": []
+}
